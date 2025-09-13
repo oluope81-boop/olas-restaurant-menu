@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Ola’s Restaurant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Ola’s Restaurant Order Form</h1>
+
+  <form id="orderForm">
+    <label>Food Item:</label>
+    <input type="text" id="foodItem" required><br><br>
+
+    <label>Quantity:</label>
+    <input type="number" id="quantity" required><br><br>
+
+    <label>Delivery:</label>
+    <input type="radio" name="delivery" value="pickup" required> Pickup
+    <input type="radio" name="delivery" value="delivery"> Delivery<br><br>
+
+    <label>Payment:</label>
+    <select id="payment">
+      <option value="card">Debit Card</option>
+      <option value="mastercard">Mastercard</option>
+    </select><br><br>
+
+    <button type="submit">Place Order</button>
+  </form>
+
+  <div id="message"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
